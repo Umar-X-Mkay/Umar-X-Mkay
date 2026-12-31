@@ -7,7 +7,7 @@
 I design and build cinematic, glassmorphism-rich web experiences —
 portfolios, concept stores, 3D showcases and tools that actually work end-to-end.
 
-**[🌐 Portfolio](https://umarfarooq-one.vercel.app/) · [✨ Agency Site](https://um4r-f4rooq-website.vercel.app/) · [📄 Résumé](https://umarfarooq-one.vercel.app/resume.html)**
+**[🌐 Portfolio](https://umarfarooq-one.vercel.app/) · [📄 Résumé](https://umarfarooq-one.vercel.app/resume.html)**
 
 </div>
 
@@ -17,7 +17,7 @@ portfolios, concept stores, 3D showcases and tools that actually work end-to-end
 
 | Project | What it is | Live |
 |---|---|---|
-| **UM4R F4ROOQ Website** | Awwwards-inspired agency portfolio with cinematic hero, marquee and drag works strip | [Visit](https://um4r-f4rooq-website.vercel.app/) |
+| **Umar Farooq Portfolio** | Black-and-gold portfolio with Three.js hero, GSAP scroll choreography and printable résumé | [Visit](https://umarfarooq-one.vercel.app/) |
 | **Honda Civic Type R 3D** | Cinematic 3D concept experience with a real FL5 model, Three.js + GSAP | [Visit](https://honda-civic-type-r-3d.vercel.app/) |
 | **Daraz-Style Ecommerce** | Red glassmorphism concept store — 132 products, working cart & checkout | [Visit](https://daraz-style-ecommerce-website.vercel.app/) |
 | **TikTok Video Downloader** | No-watermark video HD/SD, MP3 audio, images & whole-profile downloads | [Visit](https://tiktok-video-downloader-xi.vercel.app) |
