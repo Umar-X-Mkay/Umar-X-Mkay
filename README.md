@@ -21,7 +21,6 @@ portfolios, concept stores, 3D showcases and tools that actually work end-to-end
 | **Honda Civic Type R 3D** | Cinematic 3D concept experience with a real FL5 model, Three.js + GSAP | [Visit](https://honda-civic-type-r-3d.vercel.app/) |
 | **Daraz-Style Ecommerce** | Red glassmorphism concept store — 132 products, working cart & checkout | [Visit](https://daraz-style-ecommerce-website.vercel.app/) |
 | **TikTok Video Downloader** | No-watermark video HD/SD, MP3 audio, images & whole-profile downloads | [Visit](https://tiktok-video-downloader-xi.vercel.app) |
-| **Car / Mobile Website** | Anime.js-style animated concept site with real Porsche & iPhone 3D models | [Visit](https://car-or-mobile-website.vercel.app/) |
 | **Fahad Aziz HSE Trainer** | Animated portfolio website for an HSE trainer, with WhatsApp contact | [Visit](https://fahad-aziz-hse-trainer-portfolio.vercel.app/) |
 
 ## 🛠️ Tech I Work With
