@@ -47,3 +47,10 @@ portfolios, concept stores, 3D showcases and tools that actually work end-to-end
 *Designed & built by **UM4R F4ROOQ** — Umar Farooq, Pakistan*
 
 </div>
+
+## 🎯 2027 Goals
+
+- [ ] Post on Instagram every day — build in public
+- [ ] Learn React + Next.js and ship a full-stack project
+- [ ] Commit consistently, every week
+- [ ] Grow GitHub, LinkedIn and Instagram together
