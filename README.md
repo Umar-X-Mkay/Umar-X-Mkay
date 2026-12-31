@@ -7,7 +7,7 @@
 I design and build cinematic, glassmorphism-rich web experiences —
 portfolios, concept stores, 3D showcases and tools that actually work end-to-end.
 
-**[🌐 Portfolio](https://umarfarooq-one.vercel.app/) · [📄 Résumé](https://umarfarooq-one.vercel.app/resume.html)**
+**[🌐 Portfolio](https://umarfarooq-one.vercel.app/) · [📄 Résumé](https://umarfarooq-one.vercel.app/resume.html) · [💼 LinkedIn](https://www.linkedin.com/in/umar-farooq-3ba843448) · [📸 Instagram](https://www.instagram.com/um4r_2005/)**
 
 </div>
 
