@@ -5,7 +5,7 @@
 ### Web developer building premium, animated websites
 
 I design and build cinematic, glassmorphism-rich web experiences —
-portfolios, concept stores, 3D showcases and tools that actually work end-to-end.
+portfolios, concept stores and tools that actually work end-to-end.
 
 **[🌐 Portfolio](https://umarfarooq-one.vercel.app/) · [📄 Résumé](https://umarfarooq-one.vercel.app/resume.html) · [💼 LinkedIn](https://www.linkedin.com/in/um4r-farooq) · [📸 Instagram](https://www.instagram.com/um4r_2005/)**
 
@@ -19,10 +19,8 @@ portfolios, concept stores, 3D showcases and tools that actually work end-to-end
 |---|---|---|
 | **Umar Farooq Portfolio** | Animated black-and-white portfolio with red UM4R identity, 3D laptop animation, sticky-stacking projects and printable résumé | [Visit](https://umarfarooq-one.vercel.app/) |
 | **YouTube Clone** | Full YouTube experience — home feed, watch page, Shorts, search, subscriptions, playlists & comments, 119 real videos | [Visit](https://youtube-clone-nine-swart.vercel.app) |
-| **Honda Civic Type R 3D** | Cinematic 3D concept experience with a real FL5 model, Three.js + GSAP | [Visit](https://honda-civic-type-r-3d.vercel.app/) |
 | **Daraz-Style Ecommerce** | Red glassmorphism concept store — 132 products, working cart & checkout | [Visit](https://daraz-style-ecommerce-website.vercel.app/) |
 | **TikTok Video Downloader** | No-watermark video HD/SD, MP3 audio, images & whole-profile downloads | [Visit](https://tiktok-video-downloader-xi.vercel.app) |
-| **Fahad Aziz HSE Trainer** | Animated portfolio website for an HSE trainer, with WhatsApp contact | [Visit](https://fahad-aziz-hse-trainer-portfolio.vercel.app/) |
 
 ## 🛠️ Tech I Work With
 
