@@ -18,6 +18,7 @@ portfolios, concept stores and tools that actually work end-to-end.
 | Project | What it is | Live |
 |---|---|---|
 | **Umar Farooq Portfolio** | Animated black-and-white portfolio with red UM4R identity, 3D laptop animation, sticky-stacking projects and printable résumé | [Visit](https://umarfarooq-one.vercel.app/) |
+| **UM4R F4ROOQ Shoe Store** | Glassmorphism 3D sneaker store — 40 pairs for men, women and kids, filters, flash sale, wishlist, cart & checkout | [Visit](https://um4r-farooq-shoe-store.vercel.app) |
 | **YouTube Clone** | Full YouTube experience — home feed, watch page, Shorts, search, subscriptions, playlists & comments, 119 real videos | [Visit](https://youtube-clone-nine-swart.vercel.app) |
 | **Daraz-Style Ecommerce** | Red glassmorphism concept store — 132 products, working cart & checkout | [Visit](https://daraz-style-ecommerce-website.vercel.app/) |
 | **TikTok Video Downloader** | No-watermark video HD/SD, MP3 audio, images & whole-profile downloads | [Visit](https://tiktok-video-downloader-xi.vercel.app) |
