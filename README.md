@@ -19,6 +19,8 @@ portfolios, concept stores and tools that actually work end-to-end.
 |---|---|---|
 | **Umar Farooq Portfolio** | Animated black-and-white portfolio with red UM4R identity, 3D laptop animation, sticky-stacking projects and printable résumé | [Visit](https://umarfarooq-one.vercel.app/) |
 | **UM4R F4ROOQ Shoe Store** | Glassmorphism 3D sneaker store — 40 pairs for men, women and kids, filters, flash sale, wishlist, cart & checkout | [Visit](https://um4r-farooq-shoe-store.vercel.app) |
+| **Paisa Tracker — PKR Expense Tracker** | Know where every rupee goes: income & expenses in PKR, monthly budget with overspend warning, category + last-7-days charts, search/filter, CSV export. Saved on your device. | [Visit](https://paisa-tracker-pi.vercel.app) |
+| **Studio Planner Dashboard** | Red-and-black studio planner with drag-and-drop weekly board, tasks, projects, team and reports — pop sound on every click. | [Visit](https://studio-planner-dashboard.vercel.app) |
 | **YouTube Clone** | Full YouTube experience — home feed, watch page, Shorts, search, subscriptions, playlists & comments, 119 real videos | [Visit](https://youtube-clone-nine-swart.vercel.app) |
 | **Daraz-Style Ecommerce** | Red glassmorphism concept store — 132 products, working cart & checkout | [Visit](https://daraz-style-ecommerce-website.vercel.app/) |
 | **TikTok Video Downloader** | No-watermark video HD/SD, MP3 audio, images & whole-profile downloads | [Visit](https://tiktok-video-downloader-xi.vercel.app) |
